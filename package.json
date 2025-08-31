@@ -1,0 +1,24 @@
+{
+  "name": "mern-crud-course",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development nodemon BACKEND/server.js",
+    "build": "npm install && npm install --prefix FRONTEND  && npm run build --prefix FRONTEND ",
+    "start": "cross-env NODE_ENV=production node BACKEND/server.js"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
